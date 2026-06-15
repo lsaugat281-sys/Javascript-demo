@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Demo</title>
+</head>
+<body>
+
+    <h1 id="heading">JavaScript Demonstration Website</h1>
+
+    <p id="message">
+        Click the button to change colours and fonts.
+    </p>
+
+    <button onclick="changePage()">
+        Click Me
+    </button>
+
+    <script>
+        function changePage() {
+
+            document.body.style.backgroundColor = "lightyellow";
+
+            document.getElementById("heading").style.color = "blue";
+
+            document.getElementById("message").style.color = "red";
+
+            document.getElementById("heading").style.fontFamily = "Georgia";
+
+            document.getElementById("message").style.fontFamily = "Courier New";
+
+            document.body.style.fontFamily = "Verdana";
+
+            document.getElementById("message").innerHTML =
+            "The colours, fonts and text have been changed using JavaScript!";
+        }
+    </script>
+
+</body>
+</html>
